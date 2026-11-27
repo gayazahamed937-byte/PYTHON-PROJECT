@@ -1,0 +1,440 @@
+/* ============================================================
+   REAL-TIME NACH MODULE
+   PURPLE + GOLD
+   ============================================================ */
+
+.realtime-page {
+    padding-bottom: 50px;
+}
+
+
+/* ============================================================
+   FLASH
+   ============================================================ */
+
+.flash-area {
+    margin: 15px 0 20px;
+}
+
+.flash-message {
+    padding: 13px 17px;
+    border-radius: 10px;
+    margin-bottom: 9px;
+    font-size: 13px;
+    border: 1px solid #e0d5c0;
+}
+
+.flash-message.success {
+    background: #f5f9f2;
+    color: #41633a;
+}
+
+.flash-message.error {
+    background: #fff5f5;
+    color: #8a3f3f;
+}
+
+
+/* ============================================================
+   CARD
+   ============================================================ */
+
+.realtime-card {
+    background: rgba(255,255,255,0.96);
+    border: 1px solid #e4d8c3;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(65,38,75,0.08);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.realtime-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 22px;
+    border-bottom: 1px solid #eee4d3;
+    background: linear-gradient(
+        135deg,
+        #fffdf9,
+        #faf5fc
+    );
+}
+
+.realtime-kicker {
+    color: #a17a20;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.realtime-card-header h2 {
+    margin: 5px 0;
+    color: #4d285e;
+    font-size: 20px;
+}
+
+.realtime-card-header p {
+    margin: 0;
+    color: #817581;
+    font-size: 12px;
+}
+
+.realtime-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4ecf7;
+    color: #5a2e6f;
+    border: 1px solid #e0d2e6;
+    font-weight: 800;
+}
+
+
+/* ============================================================
+   FORM
+   ============================================================ */
+
+.realtime-form {
+    padding: 22px;
+}
+
+.realtime-section-title {
+    margin: 17px 0 12px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #e8ddca;
+    color: #5a2e6f;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+}
+
+.realtime-field {
+    margin-bottom: 15px;
+}
+
+.realtime-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #594d5d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.realtime-field input,
+.realtime-field select {
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 8px;
+    border: 1px solid #d9cfbf;
+    background: #fff;
+    color: #392f3e;
+    font-size: 13px;
+    outline: none;
+}
+
+.realtime-field input:focus,
+.realtime-field select:focus {
+    border-color: #9a73a8;
+    box-shadow: 0 0 0 3px rgba(112,70,130,.08);
+}
+
+.realtime-field small {
+    display: block;
+    margin-top: 5px;
+    color: #8b808d;
+    font-size: 10px;
+}
+
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.realtime-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 17px;
+    border-top: 1px solid #eadfcd;
+}
+
+.realtime-button {
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 19px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.realtime-button.primary {
+    background: linear-gradient(
+        135deg,
+        #5a2e6f,
+        #79478d
+    );
+    color: #fff;
+}
+
+.realtime-button.secondary {
+    background: #fff;
+    color: #5a2e6f;
+    border: 1px solid #d8c8df;
+}
+
+
+/* ============================================================
+   CSV
+   ============================================================ */
+
+.csv-form {
+    padding: 20px 22px 10px;
+}
+
+.csv-upload-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.csv-upload-row input[type="file"] {
+    flex: 1;
+    padding: 9px;
+    border: 1px dashed #cbbca5;
+    border-radius: 8px;
+    background: #fffdf8;
+}
+
+.csv-note {
+    margin: 5px 22px 20px;
+    padding: 13px 15px;
+    background: #fbf8ef;
+    border-left: 3px solid #d1b66f;
+    color: #706671;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   NOTICE REGISTER
+   ============================================================ */
+
+.notice-register {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.notice-row {
+    background: #fff;
+    border: 1px solid #e4d8c4;
+    border-radius: 13px;
+    padding: 16px;
+    box-shadow: 0 5px 17px rgba(55,34,62,.06);
+}
+
+.notice-main {
+    display: grid;
+    grid-template-columns:
+        1.3fr
+        1.25fr
+        .8fr
+        1fr;
+    gap: 18px;
+    align-items: center;
+}
+
+.notice-id {
+    display: inline-block;
+    margin-bottom: 4px;
+    color: #a17a20;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.notice-customer h3 {
+    margin: 0;
+    color: #4d285e;
+    font-size: 16px;
+}
+
+.notice-customer p {
+    margin: 5px 0 0;
+    color: #817581;
+    font-size: 10px;
+}
+
+.notice-code {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 5px;
+    background: #f3ebf6;
+    color: #5a2e6f;
+    font-size: 9px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.notice-reason strong {
+    display: block;
+    color: #4f4653;
+    font-size: 11px;
+}
+
+.notice-reason small {
+    display: block;
+    color: #8b808d;
+    font-size: 9px;
+    margin-top: 4px;
+}
+
+.notice-money span {
+    display: block;
+    color: #8b808d;
+    font-size: 9px;
+}
+
+.notice-money strong {
+    display: block;
+    color: #5a2e6f;
+    font-size: 17px;
+    margin-top: 3px;
+}
+
+.notice-status-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.notice-status-list span {
+    color: #766b78;
+    font-size: 9px;
+}
+
+.notice-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #eee5d6;
+}
+
+.notice-actions form {
+    margin: 0;
+}
+
+.notice-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-radius: 7px;
+    padding: 8px 11px;
+    border: 1px solid #d9ccba;
+    background: #fff;
+    color: #5a2e6f;
+    font-size: 9px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.notice-action.payment {
+    background: #f8f1df;
+    border-color: #d8c48e;
+    color: #725a18;
+}
+
+.notice-action.notify {
+    background: #5a2e6f;
+    color: white;
+    border-color: #5a2e6f;
+}
+
+.notice-action.open {
+    background: #f3ebf6;
+}
+
+.notice-empty {
+    text-align: center;
+    padding: 55px 20px;
+    border: 1px dashed #d9cbb8;
+    border-radius: 13px;
+    background: rgba(255,255,255,.7);
+}
+
+.notice-empty-icon {
+    font-size: 30px;
+    color: #8a5b9b;
+}
+
+.notice-empty h2 {
+    color: #5a2e6f;
+    font-size: 20px;
+}
+
+.notice-empty p {
+    color: #817581;
+    font-size: 11px;
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 850px) {
+
+    .notice-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .csv-upload-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .notice-main {
+        grid-template-columns: 1fr;
+    }
+
+    .realtime-card-header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .realtime-form {
+        padding: 17px;
+    }
+
+    .csv-form {
+        padding: 17px;
+    }
+
+    .csv-note {
+        margin: 5px 17px 17px;
+    }
+
+    .realtime-actions {
+        flex-direction: column;
+    }
+
+    .realtime-button {
+        width: 100%;
+    }
+
+}
